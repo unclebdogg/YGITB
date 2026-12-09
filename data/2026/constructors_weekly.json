@@ -1749,17 +1749,121 @@
       "1264781179337322496": "leejsv"
     },
     "winners": {
-      "mnf_best_player": [],
-      "top_qb": [],
-      "top_rb": [],
-      "top_wr": [],
-      "top_te": [],
-      "top_dst": [],
-      "top_k": [],
-      "top_bench": [],
-      "largest_diff": []
+      "mnf_best_player": [
+        {
+          "user_id": "1260776369839673345",
+          "display_name": "Leviathan35",
+          "team_name": "Leviathan35",
+          "points": 26.5,
+          "player_id": "9753",
+          "player_name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "top_qb": [
+        {
+          "user_id": "474749566663520256",
+          "display_name": "mavbenson",
+          "team_name": "mavbenson",
+          "points": 26.1,
+          "player_id": "12522",
+          "player_name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN"
+        }
+      ],
+      "top_rb": [
+        {
+          "user_id": "1260776369839673345",
+          "display_name": "Leviathan35",
+          "team_name": "Leviathan35",
+          "points": 26.5,
+          "player_id": "9753",
+          "player_name": "Zach Charbonnet",
+          "position": "RB",
+          "team": "SEA"
+        }
+      ],
+      "top_wr": [
+        {
+          "user_id": "1258237830732193792",
+          "display_name": "nlredfern",
+          "team_name": "nlredfern",
+          "points": 40.9,
+          "player_id": "6794",
+          "player_name": "Justin Jefferson",
+          "position": "WR",
+          "team": "MIN"
+        }
+      ],
+      "top_te": [
+        {
+          "user_id": "1258237830732193792",
+          "display_name": "nlredfern",
+          "team_name": "nlredfern",
+          "points": 18.7,
+          "player_id": "8131",
+          "player_name": "Isaiah Likely",
+          "position": "TE",
+          "team": "NYG"
+        }
+      ],
+      "top_dst": [
+        {
+          "user_id": "1260776369839673345",
+          "display_name": "Leviathan35",
+          "team_name": "Leviathan35",
+          "points": 10.0,
+          "player_id": "DET",
+          "player_name": "DET D/ST",
+          "position": "D/ST",
+          "team": "DET"
+        }
+      ],
+      "top_k": [
+        {
+          "user_id": "1260776369839673345",
+          "display_name": "Leviathan35",
+          "team_name": "Leviathan35",
+          "points": 14.0,
+          "player_id": "11792",
+          "player_name": "Will Reichard",
+          "position": "K",
+          "team": "MIN"
+        }
+      ],
+      "top_bench": [
+        {
+          "user_id": "1260776369839673345",
+          "display_name": "Leviathan35",
+          "team_name": "Leviathan35",
+          "points": 29.32,
+          "player_id": "8183",
+          "player_name": "Brock Purdy",
+          "position": "QB",
+          "team": "SF"
+        }
+      ],
+      "largest_diff": [
+        {
+          "user_id": "1261169947501920258",
+          "display_name": "Tedwood",
+          "team_name": "Tedwood",
+          "points": 67.56,
+          "player_id": "",
+          "player_name": "",
+          "position": "",
+          "team": ""
+        }
+      ]
     },
-    "weekly_points": {}
+    "weekly_points": {
+      "1260776369839673345": 5,
+      "1258237830732193792": 2,
+      "474749566663520256": 1,
+      "1261169947501920258": 1
+    }
   },
   "14": {
     "users": {
