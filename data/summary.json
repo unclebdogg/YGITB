@@ -601,22 +601,17 @@
     "2026": {
       "head_to_head": {
         "K309h": {
-          "naveb": 2,
+          "naveb": 5,
           "leejsv": 1,
           "nlredfern": 1,
-          "Franc19": 2,
-          "Leviathan35": 1,
-          "jacross2000": 1,
-          "Tedwood": 1
+          "Franc19": 1,
+          "Leviathan35": 1
         },
         "jacross2000": {
-          "Franc19": 2,
+          "Franc19": 3,
           "leejsv": 1,
           "K309h": 1,
-          "naveb": 1,
-          "nlredfern": 1,
-          "Leviathan35": 1,
-          "mavbenson": 1
+          "naveb": 1
         },
         "mavbenson": {
           "Tedwood": 1,
@@ -636,19 +631,17 @@
           "K309h": 1,
           "mavbenson": 1,
           "jacross2000": 1,
-          "Tedwood": 2,
+          "Tedwood": 1,
           "Franc19": 1,
           "nlredfern": 1
         },
         "nlredfern": {
           "leejsv": 2,
           "Leviathan35": 1,
-          "jacross2000": 1,
+          "jacross2000": 2,
           "Tedwood": 2,
           "naveb": 1,
-          "K309h": 1,
-          "Franc19": 1,
-          "StatutoryRaitests": 1
+          "K309h": 1
         },
         "StatutoryRaitests": {
           "jacross2000": 2,
@@ -664,25 +657,22 @@
           "K309h": 1,
           "jacross2000": 1,
           "mavbenson": 1,
-          "naveb": 1,
-          "leejsv": 1
+          "naveb": 1
         },
         "naveb": {
           "jacross2000": 1,
           "Tedwood": 1,
-          "leejsv": 2,
-          "Franc19": 1,
-          "StatutoryRaitests": 1,
-          "mavbenson": 1
+          "leejsv": 1,
+          "Franc19": 1
         },
         "Franc19": {
           "naveb": 1,
-          "leejsv": 2,
+          "leejsv": 1,
           "nlredfern": 1,
           "StatutoryRaitests": 1
         },
         "leejsv": {
-          "Tedwood": 1,
+          "Tedwood": 2,
           "StatutoryRaitests": 1,
           "K309h": 1,
           "Leviathan35": 1,
@@ -690,16 +680,16 @@
         }
       },
       "team_points": {
-        "K309h": 1437.6,
-        "naveb": 1341.2399999999998,
-        "jacross2000": 1566.66,
-        "Franc19": 1423.6399999999996,
-        "mavbenson": 1753.08,
-        "Tedwood": 1541.9,
-        "Leviathan35": 1665.12,
-        "StatutoryRaitests": 1578.4599999999998,
-        "nlredfern": 1723.6599999999999,
-        "leejsv": 1583.5800000000004
+        "K309h": 1546.56,
+        "naveb": 1452.3999999999999,
+        "jacross2000": 1683.7,
+        "Franc19": 1523.2799999999997,
+        "mavbenson": 1891.9199999999998,
+        "Tedwood": 1631.6200000000001,
+        "Leviathan35": 1760.1,
+        "StatutoryRaitests": 1691.1399999999999,
+        "nlredfern": 1886.4199999999998,
+        "leejsv": 1748.7600000000004
       },
       "weekly_highs": [
         {
@@ -1096,31 +1086,31 @@
           "season": "2026",
           "week": "14",
           "team": "K309h",
-          "points": 0.0
+          "points": 108.96
         },
         {
           "season": "2026",
           "week": "14",
           "team": "naveb",
-          "points": 0.0
+          "points": 111.16
         },
         {
           "season": "2026",
           "week": "14",
-          "team": "jacross2000",
-          "points": 0.0
+          "team": "nlredfern",
+          "points": 162.76
         },
         {
           "season": "2026",
           "week": "14",
           "team": "mavbenson",
-          "points": 0.0
+          "points": 138.84
         },
         {
           "season": "2026",
           "week": "14",
-          "team": "Tedwood",
-          "points": 0.0
+          "team": "leejsv",
+          "points": 165.18
         },
         {
           "season": "2026",
@@ -1131,7 +1121,7 @@
         {
           "season": "2026",
           "week": "15",
-          "team": "naveb",
+          "team": "jacross2000",
           "points": 0.0
         },
         {
@@ -1149,67 +1139,19 @@
         {
           "season": "2026",
           "week": "15",
-          "team": "Franc19",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "16",
-          "team": "K309h",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "16",
-          "team": "naveb",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "16",
-          "team": "jacross2000",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "16",
-          "team": "nlredfern",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "16",
           "team": "StatutoryRaitests",
           "points": 0.0
         },
         {
           "season": "2026",
-          "week": "17",
+          "week": "16",
           "team": "K309h",
           "points": 0.0
         },
         {
           "season": "2026",
           "week": "17",
-          "team": "naveb",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "17",
-          "team": "jacross2000",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "17",
-          "team": "Leviathan35",
-          "points": 0.0
-        },
-        {
-          "season": "2026",
-          "week": "17",
-          "team": "nlredfern",
+          "team": "K309h",
           "points": 0.0
         }
       ]
@@ -1222,18 +1164,16 @@
         "naveb": 3,
         "StatutoryRaitests": 2,
         "leejsv": 2,
-        "mavbenson": 2,
+        "mavbenson": 1,
         "Tedwood": 1,
-        "Franc19": 2,
-        "nlredfern": 1,
-        "Leviathan35": 1
+        "Franc19": 3
       },
       "naveb": {
-        "StatutoryRaitests": 2,
+        "StatutoryRaitests": 1,
         "Tedwood": 3,
         "Leviathan35": 1,
-        "mavbenson": 2,
-        "leejsv": 3,
+        "mavbenson": 1,
+        "leejsv": 2,
         "K309h": 1,
         "jacross2000": 1,
         "Franc19": 1
@@ -1244,7 +1184,7 @@
         "naveb": 1,
         "nlredfern": 1,
         "StatutoryRaitests": 2,
-        "Tedwood": 1,
+        "Tedwood": 2,
         "Leviathan35": 1,
         "jacross2000": 1
       },
@@ -1252,7 +1192,7 @@
         "Franc19": 3,
         "K309h": 3,
         "jacross2000": 3,
-        "Tedwood": 3,
+        "Tedwood": 2,
         "leejsv": 2,
         "StatutoryRaitests": 3,
         "nlredfern": 2,
@@ -1263,7 +1203,7 @@
         "nlredfern": 1,
         "StatutoryRaitests": 2,
         "jacross2000": 2,
-        "leejsv": 2,
+        "leejsv": 1,
         "K309h": 2,
         "Franc19": 3,
         "Leviathan35": 1,
@@ -1287,19 +1227,18 @@
         "Tedwood": 1,
         "StatutoryRaitests": 2,
         "naveb": 2,
-        "leejsv": 3,
+        "leejsv": 2,
         "nlredfern": 1
       },
       "nlredfern": {
         "leejsv": 3,
         "mavbenson": 2,
         "Leviathan35": 4,
-        "Franc19": 4,
+        "Franc19": 3,
         "naveb": 2,
-        "jacross2000": 2,
+        "jacross2000": 3,
         "K309h": 2,
-        "Tedwood": 3,
-        "StatutoryRaitests": 1
+        "Tedwood": 3
       },
       "StatutoryRaitests": {
         "leejsv": 3,
@@ -1313,27 +1252,26 @@
       },
       "K309h": {
         "StatutoryRaitests": 1,
-        "naveb": 4,
-        "jacross2000": 2,
+        "naveb": 7,
+        "jacross2000": 1,
         "leejsv": 2,
         "mavbenson": 1,
         "nlredfern": 1,
-        "Franc19": 2,
-        "Leviathan35": 1,
-        "Tedwood": 1
+        "Franc19": 1,
+        "Leviathan35": 1
       }
     },
     "team_points": {
-      "K309h": 3555.68,
-      "jacross2000": 3581.1800000000003,
-      "naveb": 3384.0,
-      "StatutoryRaitests": 3527.86,
-      "mavbenson": 3734.08,
-      "leejsv": 3550.7200000000003,
-      "Leviathan35": 3916.1600000000003,
-      "Franc19": 3354.3999999999996,
-      "nlredfern": 3977.7599999999998,
-      "Tedwood": 3473.1400000000003
+      "K309h": 3664.64,
+      "jacross2000": 3698.2200000000003,
+      "naveb": 3495.16,
+      "StatutoryRaitests": 3640.54,
+      "mavbenson": 3872.9199999999996,
+      "leejsv": 3715.9000000000005,
+      "Leviathan35": 4011.1400000000003,
+      "Franc19": 3454.04,
+      "nlredfern": 4140.5199999999995,
+      "Tedwood": 3562.8600000000006
     },
     "weekly_highs": [
       {
@@ -1409,6 +1347,12 @@
         "points": 166.76
       },
       {
+        "season": "2026",
+        "week": "14",
+        "team": "leejsv",
+        "points": 165.18
+      },
+      {
         "season": "2025",
         "week": "10",
         "team": "Leviathan35",
@@ -1431,6 +1375,12 @@
         "week": "04",
         "team": "jacross2000",
         "points": 163.12
+      },
+      {
+        "season": "2026",
+        "week": "14",
+        "team": "nlredfern",
+        "points": 162.76
       },
       {
         "season": "2025",
@@ -1689,6 +1639,12 @@
         "week": "13",
         "team": "Leviathan35",
         "points": 138.98
+      },
+      {
+        "season": "2026",
+        "week": "14",
+        "team": "mavbenson",
+        "points": 138.84
       },
       {
         "season": "2025",
@@ -2093,6 +2049,12 @@
         "points": 111.24
       },
       {
+        "season": "2026",
+        "week": "14",
+        "team": "naveb",
+        "points": 111.16
+      },
+      {
         "season": "2025",
         "week": "13",
         "team": "mavbenson",
@@ -2109,6 +2071,12 @@
         "week": "13",
         "team": "jacross2000",
         "points": 109.94
+      },
+      {
+        "season": "2026",
+        "week": "14",
+        "team": "K309h",
+        "points": 108.96
       },
       {
         "season": "2025",
@@ -2226,44 +2194,14 @@
       },
       {
         "season": "2026",
-        "week": "14",
+        "week": "15",
         "team": "K309h",
         "points": 0.0
       },
       {
         "season": "2026",
-        "week": "14",
-        "team": "naveb",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "14",
+        "week": "15",
         "team": "jacross2000",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "14",
-        "team": "mavbenson",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "14",
-        "team": "Tedwood",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "15",
-        "team": "K309h",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "15",
-        "team": "naveb",
         "points": 0.0
       },
       {
@@ -2281,67 +2219,19 @@
       {
         "season": "2026",
         "week": "15",
-        "team": "Franc19",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "16",
-        "team": "K309h",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "16",
-        "team": "naveb",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "16",
-        "team": "jacross2000",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "16",
-        "team": "nlredfern",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "16",
         "team": "StatutoryRaitests",
         "points": 0.0
       },
       {
         "season": "2026",
-        "week": "17",
+        "week": "16",
         "team": "K309h",
         "points": 0.0
       },
       {
         "season": "2026",
         "week": "17",
-        "team": "naveb",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "17",
-        "team": "jacross2000",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "17",
-        "team": "Leviathan35",
-        "points": 0.0
-      },
-      {
-        "season": "2026",
-        "week": "17",
-        "team": "nlredfern",
+        "team": "K309h",
         "points": 0.0
       }
     ]

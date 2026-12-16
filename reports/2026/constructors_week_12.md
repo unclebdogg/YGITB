@@ -1,5 +1,5 @@
 # Salt Shaker Constructors — Week 12
-_Generated: 2026-12-09 07:30 UTC_
+_Generated: 2026-12-16 10:06 UTC_
 
 ## Weekly Category Winners
 | Category | Manager | Player | Pos | Team | Pts |
@@ -42,15 +42,15 @@ _Generated: 2026-12-09 07:30 UTC_
 ## Constructors Standings (Cumulative)
 | Rank | Manager | Points |
 |---|---|---|
-| 1 | mavbenson | 18 |
-| 2 | nlredfern | 16 |
+| 1 | nlredfern | 19 |
+| 2 | mavbenson | 18 |
 | 3 | Leviathan35 | 15 |
-| 4 | jacross2000 | 13 |
-| 5 | Tedwood | 13 |
-| 6 | StatutoryRaitests | 12 |
-| 7 | K309h | 9 |
-| 8 | leejsv | 9 |
-| 9 | Franc19 | 6 |
+| 4 | Tedwood | 14 |
+| 5 | jacross2000 | 13 |
+| 6 | leejsv | 13 |
+| 7 | StatutoryRaitests | 12 |
+| 8 | K309h | 9 |
+| 9 | Franc19 | 7 |
 | 10 | naveb | 6 |
 
 _Scoring config:_ mnf_best_player:1, top_qb:1, top_rb:1, top_wr:1, top_te:1, top_dst:1, top_k:1, top_bench:1, largest_diff:1
