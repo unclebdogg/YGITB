@@ -1,5 +1,5 @@
 # Salt Shaker Constructors — Week 2
-_Generated: 2026-12-16 10:06 UTC_
+_Generated: 2026-12-23 03:08 UTC_
 
 ## Weekly Category Winners
 | Category | Manager | Player | Pos | Team | Pts |
@@ -38,14 +38,14 @@ _Generated: 2026-12-16 10:06 UTC_
 ## Constructors Standings (Cumulative)
 | Rank | Manager | Points |
 |---|---|---|
-| 1 | nlredfern | 19 |
-| 2 | mavbenson | 18 |
-| 3 | Leviathan35 | 15 |
-| 4 | Tedwood | 14 |
-| 5 | jacross2000 | 13 |
+| 1 | nlredfern | 21 |
+| 2 | mavbenson | 19 |
+| 3 | Leviathan35 | 17 |
+| 4 | jacross2000 | 15 |
+| 5 | Tedwood | 14 |
 | 6 | leejsv | 13 |
-| 7 | StatutoryRaitests | 12 |
-| 8 | K309h | 9 |
+| 7 | StatutoryRaitests | 13 |
+| 8 | K309h | 10 |
 | 9 | Franc19 | 7 |
 | 10 | naveb | 6 |
 
